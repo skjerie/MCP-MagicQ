@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+out/
+*.log
+# local settings, secrets and rig data: never publish
+.env*
+data/*
+!data/voice_aliases.example.json
+notes/my_rig.md
+# MagicQ show files and audio
+*.shw
+*.sbk
+*.xhw
+*.wav
+*.mp3

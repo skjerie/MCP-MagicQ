@@ -1,0 +1,13 @@
+mcp>=2.4,<3
+python-osc>=1.10
+pydantic>=2
+pymupdf>=1.24          # one-time: extract the MagicQ manual PDF to data/manual.txt
+numpy>=1.26
+faster-whisper>=1.2    # voice (local Whisper)
+sounddevice>=0.5       # microphone
+pynput>=1.7            # push-to-talk key
+nvidia-cublas-cu12     # optional: Whisper on NVIDIA GPU
+nvidia-cudnn-cu12      # optional: Whisper on NVIDIA GPU
+anthropic>=2           # optional: --llm haiku
+httpx>=0.27            # optional: --llm local (Ollama / LM Studio)
+av                     # audio decoding
